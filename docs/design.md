@@ -40,6 +40,7 @@ Solution layout
 
 Repo-thinkschool-sharmilaB
 
+```
 thinkschool-sharmilaB
 ├── docs
 │   └── design.md
@@ -64,4 +65,4 @@ thinkschool-sharmilaB
 │   └── MealPause.IntegrationTests
 ├── .gitignore
 └── MealPause.slnx
-
+```
