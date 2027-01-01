@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MealPauseApi/MealPauseApi.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Billing/">
+    <Project Path="src/Modules/Billing/MealPause.Billing.Application/MealPause.Billing.Application.csproj" />
+    <Project Path="src/Modules/Billing/MealPause.Billing.Domain/MealPause.Billing.Domain.csproj" />
+    <Project Path="src/Modules/Billing/MealPause.Billing.Infrastructure/MealPause.Billing.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Kitchen/">
+    <Project Path="src/Modules/Kitchen/MealPause.Kitchen.Application/MealPause.Kitchen.Application.csproj" />
+    <Project Path="src/Modules/Kitchen/MealPause.Kitchen.Domain/MealPause.Kitchen.Domain.csproj" />
+    <Project Path="src/Modules/Kitchen/MealPause.Kitchen.Infrastructure/MealPause.Kitchen.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Subscriptions/">
+    <Project Path="src/Modules/Subscriptions/MealPause.Subscriptions.Application/MealPause.Subscriptions.Application.csproj" />
+    <Project Path="src/Modules/Subscriptions/MealPause.Subscriptions.Contracts/MealPause.Subscriptions.Contracts.csproj" />
+    <Project Path="src/Modules/Subscriptions/MealPause.Subscriptions.Domain/MealPause.Subscriptions.Domain.csproj" />
+    <Project Path="src/Modules/Subscriptions/MealPause.Subscriptions.Infrastructure/MealPause.Subscriptions.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MealPause.IntegrationTests/MealPause.IntegrationTests.csproj" />
+    <Project Path="tests/MealPause.UnitTests/MealPause.UnitTests.csproj" />
+  </Folder>
+</Solution>
